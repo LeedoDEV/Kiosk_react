@@ -1,0 +1,75 @@
+.containerC {
+  padding: 20px;
+  border: 1px solid black;
+  margin: 40px auto;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 600px;
+  text-align: center;
+}
+
+.titleC {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.headerC,
+.rowC {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+}
+
+.headerC {
+  font-weight: bold;
+  border-bottom: 2px solid #f14b4b;
+}
+
+.nameC {
+  flex: 2;
+}
+
+.priceC,
+.totalC {
+  flex: 1;
+  text-align: center;
+}
+
+.footerC {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  align-items: center;
+}
+
+.footerC button {
+  padding: 10px 20px;
+  font-size: 18px;
+  background-color: #f14b4b;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.footerC span {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.img {
+  width: 150px;
+  height: 125px;
+}
+
+.endBtn {
+  padding: 15px 30px;
+  font-size: 15px;
+  background-color: #f14b4b;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
